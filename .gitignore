@@ -1,0 +1,34 @@
+# Ambiente virtual
+venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Arquivos de configuração sensíveis
+.env
+
+
+# Arquivos de database locais
+db.sqlite3
+
+# Diretórios de migrações (opcional, mas geralmente sim)
+*/migrations/*.py
+*/migrations/*.pyc
+!*/migrations/__init__.py
+
+# Arquivos estáticos compilados (se existir)
+staticfiles/
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# MacOS
+.DS_Store
+
+# Logs
+*.log
